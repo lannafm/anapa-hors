@@ -95,18 +95,19 @@
     padding: var(--v-4) var(--v-5); border-radius: var(--v-radius); background: color-mix(in oklab, var(--v-surface) 78%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: var(--v-e1); }
   .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); letter-spacing: -.01em; }
   @media (max-width: 860px) {
-    /* телефон: верх сцены – холст с текстом, фото занимает нижние 72 % и сшивается с холстом по песку */
-    .hero__back { inset: auto 0 0 0; height: 72%; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%); mask-image: linear-gradient(to bottom, transparent, #000 14%); }
-    .hero__back img { width: 100%; height: 100%; left: 0; top: 0; object-position: center bottom; }
-    .hero__col { background: linear-gradient(to bottom, var(--v-canvas) 0%, var(--v-canvas) 28%, transparent 46%); }
-    .v-page .hero__copy { top: 4.6rem; bottom: auto; max-width: none; }
+    /* телефон: колонка — текст с кнопкой на холсте сверху, фото ниже целиком, без наложений */
+    #top [data-v-stage] { display: flex; flex-direction: column; }
+    .hero__back { position: relative; inset: auto; order: 2; flex: 1 1 auto; height: auto; min-height: 36%; -webkit-mask-image: none; mask-image: none; }
+    .hero__back img { width: 100%; height: 100%; left: 0; top: 0; object-position: center 62%; }
+    .hero__col { display: none; }
+    .v-page .hero__copy { position: relative; order: 1; top: auto; bottom: auto; left: 0; right: 0; width: auto; max-width: none; padding: 4.4rem var(--v-gutter) var(--v-5); }
     .hero__copy .v-display { font-size: clamp(1.7rem, 1rem + 4.2vw, 2.4rem); }
     .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-3); max-width: 36ch; }
     .hero__label { margin-bottom: var(--v-3); }
     .hero__cta { margin-top: var(--v-4); gap: var(--v-2) var(--v-5); }
     .hero__note { display: none; }
   }
-  @media (max-width: 600px) and (max-height: 700px) { .hero__back { height: 64%; } .hero__copy .v-lede { display: none; } }
+  @media (max-width: 600px) and (max-height: 760px) { .hero__copy .v-lede { display: none; } }
 
   /* ---- знакомо: строки боли, поворот, широкий кадр со шторкой ------------- */
   .poka__head { display: grid; gap: var(--v-3); margin-bottom: var(--v-6); max-width: 52rem; }
