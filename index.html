@@ -76,7 +76,9 @@
   @media (max-width: 430px) { .bar { gap: var(--v-2); } .bar__mark { font-size: .8rem; } .bar__mark img { display: none; } .bar .v-btn { padding: 0 .7em; } }
   @media (max-width: 380px) { .bar { padding-inline: 16px; } }
   @media (max-width: 370px) { .bar__mark { font-size: .72rem; } }
-  @media (max-width: 860px) { .bar.is-scrolled { background: color-mix(in oklab, var(--v-canvas) 96%, transparent); } }
+  @media (max-width: 860px) { .bar.is-scrolled { background: color-mix(in oklab, var(--v-canvas) 96%, transparent); }
+    /* на телефоне кнопка в шапке не нужна: та же кнопка есть на первом экране и в финале */
+    .bar .v-btn { display: none; } }
 
   /* ---- hero: групповое занятие на манеже, слева пустой песок --------------- */
   .hero__back img { position: absolute; max-width: none; width: 108%; height: 108%; left: -4%; top: 3%; object-fit: cover; object-position: left top; }
