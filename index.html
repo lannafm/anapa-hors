@@ -38,7 +38,7 @@
     --v-shadow-color: 60 48 30;
     --v-radius: 18px;
     --v-display-weight: 600;
-    --v-section: clamp(2.5rem, 5.5vw, 4.75rem);
+    --v-section: clamp(2rem, 4.2vw, 3.75rem);
     --v-track-tight: -0.02em;
     /* полупрозрачные подложки считаем от палитры, чтобы смена палитры была одной правкой */
     --v-canvas-88: color-mix(in oklab, var(--v-canvas) 88%, transparent);
@@ -111,7 +111,7 @@
 
   /* ---- знакомо: строки боли, поворот, широкий кадр со шторкой ------------- */
   .poka__head { display: grid; gap: var(--v-3); margin-bottom: var(--v-6); max-width: 52rem; }
-  .poka__grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--v-9); align-items: start; margin-bottom: var(--v-7); }
+  .poka__grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--v-9); align-items: start; margin-bottom: var(--v-5); }
   .rows li { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
   .rows li:last-child { border-bottom: 1px solid var(--v-hair); }
   .rows h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -.01em; line-height: 1.2; }
@@ -124,7 +124,7 @@
   .poka__fig figcaption { position: absolute; left: var(--v-5); bottom: var(--v-5); z-index: 1; font-size: var(--v-t-sm); color: var(--v-ink); max-width: 34ch;
     padding: var(--v-3) var(--v-4); border-radius: calc(var(--v-radius) - 6px); background: color-mix(in oklab, var(--v-surface) 82%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
   @media (max-width: 860px) {
-    .poka__grid { grid-template-columns: 1fr; gap: var(--v-6); margin-bottom: var(--v-7); }
+    .poka__grid { grid-template-columns: 1fr; gap: var(--v-6); margin-bottom: var(--v-5); }
     .turn { position: static; padding: var(--v-5); }
     .poka__fig { aspect-ratio: 4 / 3; }
     .poka__fig img { object-position: 80% center; }
@@ -277,7 +277,7 @@
   }
 
   /* ---- отзывы с Яндекс.Карт: одна крупная цитата и две малые --------------- */
-  .reviews__head { display: flex; flex-wrap: wrap; gap: var(--v-6); align-items: end; justify-content: space-between; margin-bottom: var(--v-7); }
+  .reviews__head { display: flex; flex-wrap: wrap; gap: var(--v-6); align-items: end; justify-content: space-between; margin-bottom: var(--v-5); }
   .reviews__rating { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-3); font-size: var(--v-t-sm); }
   .reviews__rating a { display: inline-flex; align-items: center; min-height: 44px; }
   .reviews__num { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-2xl); line-height: 1; }
@@ -468,7 +468,7 @@
     </section>
 
     <!-- 5 · ДОПОЛНИТЕЛЬНАЯ УСЛУГА: сказочная фотосессия с лошадью -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#f4f0e6" id="fotosessiya" aria-label="Сказочная фотосессия с лошадью">
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#f4f0e6" id="fotosessiya" aria-label="Сказочная фотосессия с лошадью">
       <div class="v-wrap phot">
         <div class="phot__copy" data-v-in data-v-stagger="70">
           <span class="v-label v-label--accent">Фотосессии</span>
